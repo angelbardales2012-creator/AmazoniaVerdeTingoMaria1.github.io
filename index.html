@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Amazonia Verde - Catálogo Carnívoras</title>
+<style>
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background-color: #e8d5f7; /* morado claro */
+  color: #2e2e2e;
+}
+header {
+  text-align: center;
+  padding: 40px;
+  background-color: #d9b3ff;
+  position: relative;
+}
+header .logo-container {
+  display: inline-block;
+  padding: 20px;
+  border-radius: 15px;
+  background: linear-gradient(to bottom, #d9b3ff, #c19cff);
+}
+header img {
+  width: 200px;
+  border-radius: 15px;
+}
+header h1 {
+  margin: 10px 0 5px 0;
+}
+.catalogo {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 25px;
+  padding: 20px;
+}
+.producto {
+  background: white;
+  padding: 15px;
+  border-radius: 10px;
+  position: relative;
+  text-align: center;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+.producto img {
+  width: 100%;
+  border-radius: 8px;
+}
+.etiqueta {
+  position: absolute;
+  top: 10px;
+  left: 10px;
+  color: white;
+  padding: 3px 8px;
+  font-size: 12px;
+  border-radius: 3px;
+  font-weight: bold;
+}
+.etiqueta.Disponible { background-color: #28a745; }
+.etiqueta.Proximamente { background-color: #ff8c00; }
+.etiqueta.Agotado { background-color: #dc3545; }
+.producto h3 {
+  margin: 10px 0 5px 0;
+}
+.producto p {
+  margin: 5px 0;
+}
+footer {
+  text-align: center;
+  padding: 15px;
+  background: #d9b3ff;
+  margin-top: 20px;
+}
+@media (max-width: 1200px) {
+  .catalogo { grid-template-columns: repeat(3, 1fr); }
+}
+@media (max-width: 900px) {
+  .catalogo { grid-template-columns: repeat(2, 1fr); }
+}
+@media (max-width: 600px) {
+  .catalogo { grid-template-columns: 1fr; }
+}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="logo-container">
+    <img src="https://scontent-lim1-1.xx.fbcdn.net/v/t39.30808-6/504162224_122121936356828541_8224590604252011713_n.jpg?_nc_cat=101&ccb=1-7&_nc_sid=6ee11a&_nc_ohc=-eHZB6BaciwQ7kNvwHyMFVC&_nc_oc=AdmWsTROXl90u0dDLr0tfqTDtIdbVJGQY8CfcFxI6xOfn7-JiSdYw98HiUeVOn-3JrI&_nc_zt=23&_nc_ht=scontent-lim1-1.xx&_nc_gid=h3YQyWwM8oR8IFtRKxxoFg&oh=00_Afm6hfUQo7vdke01Bu2NUxsKXiGyNlcVGWi5J5dfngUmHg&oe=695A5C17" alt="Logo Amazonia Verde">
+  </div>
+  <h1>Amazonia Verde</h1>
+  <p>Catálogo de plantas carnívoras</p>
+</header>
+
+<section class="catalogo">
+
+<!-- Dionaea -->
+<div class="producto"><div class="etiqueta Disponible">Disponible</div><img src="https://nachoplantascarnivorasuruguay.com.uy/wp-content/uploads/2021/08/Planta-Carnivora-Venus-Atrapamoscas-Nacho-Plantas-Carnivoras-Montevideo-Uruguay-1024x1024.jpg" alt="Típica"><h3>Dionaea muscipula 'Típica'</h3><p>Chica: S/20</p><p>Mediana: S/30</p><p>Grande: S/45</p></div>
+<div class="producto"><div class="etiqueta Agotado">Agotado</div><img src="https://cdn11.bigcommerce.com/s-4kt71d4v98/images/stencil/800x800/products/202/1475/redsawtooth-1__42571.1625790453.jpg?c=1" alt="Red Sawtooth"><h3>Dionaea muscipula 'Red Sawtooth'</h3><p>Chica: S/20</p><p>Mediana: S/30</p><p>Grande: S/45</p></div>
+<div class="producto"><div class="etiqueta Proximamente">Próximamente</div><img src="https://i40.servimg.com/u/f40/09/00/69/48/green_17.jpg" alt="Green Sawtooth"><h3>Dionaea muscipula 'Green Sawtooth'</h3><p>Chica: S/20</p><p>Mediana: S/30</p><p>Grande: S/45</p></div>
+<div class="producto"><div class="etiqueta Disponible">Disponible</div><img src="https://venus.ecoterra-innova.pe/wp-content/uploads/2020/09/venus-atrapamoscas-sawtooth-mundo-venus.jpg" alt="Sawtooth"><h3>Dionaea muscipula 'Sawtooth'</h3><p>Chica: S/20</p><p>Mediana: S/30</p><p>Grande: S/45</p></div>
+<div class="producto"><div class="etiqueta Proximamente">Próximamente</div><img src="https://rainbowcarnivorousplants.com/cdn/shop/products/VFTKayan_2.jpg?v=1624135957" alt="Kayan"><h3>Dionaea muscipula 'Kayan'</h3><p>Chica: S/20</p><p>Mediana: S/30</p><p>Grande: S/45</p></div>
+<div class="producto"><div class="etiqueta Disponible">Disponible</div><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTMgwrDoZiS0E2NXPUq5m14GAZ59GF1LpN0QA&s" alt="Gap Teeth"><h3>Dionaea muscipula 'Gap Teeth'</h3><p>Chica: S/20</p><p>Mediana: S/30</p><p>Grande: S/45</p></div>
+<div class="producto"><div class="etiqueta Agotado">Agotado</div><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSx7jDuP_j0zJRR2eZ6tDRTNp-uQULB1RPlHg&s" alt="Korean Melody Shark"><h3>Dionaea muscipula 'Korean Melody Shark'</h3><p>Chica: S/20</p><p>Mediana: S/30</p><p>Grande: S/45</p></div>
+<div class="producto"><div class="etiqueta Disponible">Disponible</div><img src="https://d2j6dbq0eux0bg.cloudfront.net/images/10325341/4463173587.jpg" alt="Ghost"><h3>Dionaea muscipula 'Ghost'</h3><p>Chica: S/20</p><p>Mediana: S/30</p><p>Grande: S/45</p></div>
+<div class="producto"><div class="etiqueta Proximamente">Próximamente</div><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTxBmvo56ZcvNoLmUssYTF80tqEHO_iu6ltcQ&s" alt="Bohemian Garnet"><h3>Dionaea muscipula 'Bohemian Garnet'</h3><p>Chica: S/20</p><p>Mediana: S/30</p><p>Grande: S/45</p></div>
+<div class="producto"><div class="etiqueta Disponible">Disponible</div><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTQM4bFiI1ELgf-aQ3vTy-bTb5FjXLSxStRpg&s" alt="Coq Couche"><h3>Dionaea muscipula 'Coq Couche'</h3><p>Chica: S/20</p><p>Mediana: S/30</p><p>Grande: S/45</p></div>
+<div class="producto"><div class="etiqueta Agotado">Agotado</div><img src="https://www.carnivero.com/cdn/shop/products/DionaeaMuscipulaWerewolf_1of1.jpg?v=1587936077&width=1445" alt="Werewolf"><h3>Dionaea muscipula 'Werewolf'</h3><p>Chica: S/20</p><p>Mediana: S/30</p><p>Grande: S/45</p></div>
+<div class="producto"><div class="etiqueta Proximamente">Próximamente</div><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ64rB-vQq2ed5lvrj1CECiFruD0wNdwxhfLg&s" alt="Dentate"><h3>Dionaea muscipula 'Dentate'</h3><p>Chica: S/20</p><p>Mediana: S/30</p><p>Grande: S/45</p></div>
+
+<!-- Drosera -->
+<div class="producto"><div class="etiqueta Disponible">Disponible</div><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS64TamFspT0VoRGs2sU9RbJxsVz0qsomEk5w&s" alt="Drosera spatulata"><h3>Drosera spatulata</h3><p>Chica: S/20</p><p>Mediana: S/30</p><p>Grande: S/45</p></div>
+<div class="producto"><div class="etiqueta Proximamente">Próximamente</div><img src="https://cdn11.bigcommerce.com/s-4kt71d4v98/images/stencil/800x800/products/293/2118/burmanii-1__64002.1666204534.jpg?c=1" alt="Drosera burmannii"><h3>Drosera burmannii</h3><p>Chica: S/20</p><p>Mediana: S/30</p><p>Grande: S/45</p></div>
+<div class="producto"><div class="etiqueta Agotado">Agotado</div><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS-ypOH0dQfHe6KUrY08G7H4PGY1PF6uDccNQ&s" alt="Drosera binata"><h3>Drosera binata</h3><p>Chica: S/20</p><p>Mediana: S/30</p><p>Grande: S/45</p></div>
+<div class="producto"><div class="etiqueta Disponible">Disponible</div><img src="https://upload.wikimedia.org/wikipedia/commons/b/b9/Drosera_filiformis_ne1.jpg" alt="Drosera filimosis"><h3>Drosera filimosis</h3><p>Chica: S/20</p><p>Mediana: S/30</p><p>Grande: S/45</p></div>
+<div class="producto"><div class="etiqueta Proximamente">Próximamente</div><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQrvdG0zDggs0_ThKJRrhaf-4YT3LTzK9RkWw&s" alt="Drosera intermedia"><h3>Drosera intermedia</h3><p>Chica: S/20</p><p>Mediana: S/30</p><p>Grande: S/45</p></div>
+
+<!-- Nepenthes -->
+<div class="producto"><div class="etiqueta Disponible">Disponible</div><img src="https://www.floraecollaborative.com/wp-content/uploads/2025/09/Close-Up-of-Nepenthes-lowii-x-veitchii-x-boschiana-x-veitchii-x-maxima-x-veitchii-x-edwardsiana-Florae-Florae-Collaborative-FC-145.08-21403-scaled.jpg" alt="Nepenthes maxima x (boschiana x veitchii)"><h3>Nepenthes maxima x (boschiana x veitchii)</h3><p>Chica: S/20</p><p>Mediana: S/30</p><p>Grande: S/45</p></div>
+
+<!-- Pinguicula -->
+<div class="producto"><div class="etiqueta Proximamente">Próximamente</div><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRQ7twrAPwReTKFG_dtFJzHQyCaAjBYKYaGkg&s" alt="Pinguicula gigantea"><h3>Pinguicula gigantea</h3><p>Chica: S/20</p><p>Mediana: S/30</p><p>Grande: S/45</p></div>
+
+</section>
+
+<footer>
+  © 2025 Amazonia Verde
+</footer>
+
+</body>
+</html>
